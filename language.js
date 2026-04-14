@@ -3,6 +3,8 @@ function languageOfAnimals(animal) {
     return 'woof woof'
   else if (animal == 'cat')
     return 'meow'
+  else if (animal == 'cow')
+    return 'moooo'
   else
-    return 'Please enter cat or dog'
+    return 'Please enter cat, dog or cow'
 }
